@@ -1,0 +1,55 @@
+[07:02:23] Starting server setup...
+[07:02:23] Updating packages...
+Hit:1 http://archive.ubuntu.com/ubuntu noble InRelease
+Hit:2 http://archive.ubuntu.com/ubuntu noble-updates InRelease
+Hit:3 http://archive.ubuntu.com/ubuntu noble-backports InRelease
+Hit:4 http://security.ubuntu.com/ubuntu noble-security InRelease
+Hit:5 https://apt.releases.hashicorp.com noble InRelease
+Reading package lists...
+Building dependency tree...
+Reading state information...
+All packages are up to date.
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Calculating upgrade...
+The following packages were automatically installed and are no longer required:
+  libllvm19 libwayland-server0
+Use 'sudo apt autoremove' to remove them.
+Get more security updates through Ubuntu Pro with 'esm-apps' enabled:
+  libmagickcore-6.q16-7t64 imagemagick-6-common libmagickwand-6.q16-7t64
+Learn more about Ubuntu Pro at https://ubuntu.com/pro
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+[07:02:32] Packages updated
+[07:02:32] Installing: git curl vim htop wget unzip net-tools
+Reading package lists...
+Building dependency tree...
+Reading state information...
+git is already the newest version (1:2.43.0-1ubuntu7.3).
+curl is already the newest version (8.5.0-2ubuntu10.9).
+vim is already the newest version (2:9.1.0016-1ubuntu7.16).
+htop is already the newest version (3.3.0-4build1).
+wget is already the newest version (1.21.4-1ubuntu4.1).
+unzip is already the newest version (6.0-28ubuntu4.1).
+net-tools is already the newest version (2.10-0.1ubuntu4.4).
+The following packages were automatically installed and are no longer required:
+  libllvm19 libwayland-server0
+Use 'sudo apt autoremove' to remove them.
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+[07:02:34] User devopsuser already exists, skipping
+[07:02:34] Timezone:                 Time zone: Africa/Lagos (WAT, +0100)
+Default incoming policy changed to 'deny'
+(be sure to update your rules accordingly)
+Default outgoing policy changed to 'allow'
+(be sure to update your rules accordingly)
+Skipping adding existing rule
+Skipping adding existing rule (v6)
+Firewall is active and enabled on system startup
+[07:02:48] Firewall enabled
+[07:02:48] Setup complete! Log saved to: /tmp/server-setup-20260625-070223.log
+
+Summary:
+  OS: Ubuntu 24.04.4 LTS
+  User created: devopsuser
+  Timezone: Africa/Lagos
+  Firewall: active
